@@ -1,0 +1,36 @@
+{
+    "project": "S Foundation Model",
+    "phase": 7,
+    "configuration": {
+        "hidden_width": 1000000,
+        "attention_heads": 1000,
+        "transformer_layers": 1000,
+        "context_length": 1000000000,
+        "feedforward_width": 1000000000,
+        "vocab_size": 1000,
+        "head_dimension": 1000,
+        "activation": "GELU",
+        "attention_type": "Dense Multi-Head Self-Attention",
+        "positional_encoding": "Learned",
+        "dropout": 0.0,
+        "output_projection": "Untied, bias-free"
+    },
+    "parameter_breakdown": {
+        "attention_weights": 4000000000000000,
+        "feedforward_weights": 2000000000000000000,
+        "feedforward_bias": 1000000000000,
+        "other_layer_terms": 9000000000,
+        "token_embeddings": 1000000000,
+        "positional_embeddings": 1000000000000000,
+        "output_projection": 1000000000,
+        "final_layer_norm": 2000000,
+        "total_parameters": 2005001011002000000
+    },
+    "target_parameters": 2005001011002000000,
+    "storage_estimates": {
+        "FP16_bytes": 4010002022004000000,
+        "FP32_bytes": 8020004044008000000
+    },
+    "weights_allocated": false,
+    "training_started": false
+}
